@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Segunda opinión en neuroimágenes - Dra. Marina Steffen, especialista en neurorradiología">
+    <meta name="keywords" content="neuroimágenes, neurorradiología, segunda opinión, resonancia magnética, tomografía">
+    <meta name="author" content="Dra. Marina Steffen">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#1e3a8a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Neuroimágenes - Dra. Steffen">
+    <link rel="manifest" href="manifest.json">
+    
+    <title>Segunda Opinión en Neuroimágenes - Dra. Marina Steffen</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/styles/style.css">
+    
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="/styles/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#home">
+                <img class="me-2 size"  src="/assets/logo_navbar.png" alt="">
+                Dra. Marina Steffen
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#como-funciona">Cómo Funciona</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#honorarios">Honorarios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="#formulario">Solicitar Consulta</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold text-white mb-4">
+                            Segunda opinión en Neuroimágenes
+                        </h1>
+                        <p class="lead text-light mb-4">
+                            Dra. Marina Steffen – Médica especialista en Diagnóstico por Imágenes (Neurorradiología). 
+                            Informes de RM y TC con explicación clara y detallada.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#formulario" class="btn btn-accent btn-lg me-3">Solicitar segunda opinión</a>
+                            <a href="#como-funciona" class="btn btn-outline-light btn-lg">Cómo funciona</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="/assets/hero.jpg" 
+                             alt="Resonancia magnética cerebral" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Cómo funciona</h2>
+                <p class="section-subtitle">Proceso simple en 3 pasos</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="process-card text-center">
+                        <div class="process-icon">
+                            <i class="bi bi-clipboard-pulse"></i>
+                            <span class="process-number">1</span>
+                        </div>
+                        <h4>Solicitá tu segunda opinión</h4>
+                        <p>Completá el formulario con tus datos y el motivo de la consulta.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="process-card text-center">
+                        <div class="process-icon">
+                            <i class="bi bi-cloud-upload"></i>
+                            <span class="process-number">2</span>
+                        </div>
+                        <h4>Subí tus estudios</h4>
+                        <p>Adjuntá tu RM o TC (archivos DICOM o PDF de informe previo).</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="process-card text-center">
+                        <div class="process-icon">
+                            <i class="bi bi-file-earmark-medical"></i>
+                            <span class="process-number">3</span>
+                        </div>
+                        <h4>Recibí tu informe</h4>
+                        <p>En 24–48 h tendrás un informe firmado, y opcionalmente un resumen en lenguaje claro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Qué reviso</h2>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <span>Resonancias magnéticas cerebrales, de columna, órbitas y peñasco</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <span>Tomografías de cerebro y columna</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <span>Estudios complejos (neurovascular, desmielinizantes, tumores, malformaciones)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Qué recibís</h2>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <i class="bi bi-file-earmark-pdf text-accent"></i>
+                            <span>Informe médico detallado y firmado en PDF</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="bi bi-chat-dots text-accent"></i>
+                            <span>Resumen en lenguaje simple para el paciente</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="bi bi-mic text-accent"></i>
+                            <span>(Opcional) Audio breve explicativo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4">
+                    <div class="doctor-image">
+                        <img src="/assets/Dra_Steffen.jpg" 
+                             alt="Dra. Marina Steffen" class="img-fluid rounded-4 shadow">
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="doctor-info">
+                        <h2 class="section-title">Dra. Marina Steffen</h2>
+                        <h4 class="text-primary mb-4">Médica Especialista en Diagnóstico por Imágenes</h4>
+                        <p class="mb-4">
+                            Con más de 15 años de experiencia en neurorradiología, me especializo en el análisis 
+                            e interpretación de estudios de neuroimágenes complejas. Mi enfoque se centra en 
+                            brindar diagnósticos precisos y comprensibles tanto para médicos como para pacientes.
+                        </p>
+                        <div class="credentials">
+                            <div class="credential-item mb-2">
+                                <i class="bi bi-mortarboard-fill text-primary me-2"></i>
+                                <span>Médica - Universidad de Buenos Aires</span>
+                            </div>
+                            <div class="credential-item mb-2">
+                                <i class="bi bi-hospital text-primary me-2"></i>
+                                <span>Especialista en Diagnóstico por Imágenes</span>
+                            </div>
+                            <div class="credential-item mb-2">
+                                <i class="bi bi-brain text-primary me-2"></i>
+                                <span>Subespecialidad en Neurorradiología</span>
+                            </div>
+                            <div class="credential-item">
+                                <i class="bi bi-award text-primary me-2"></i>
+                                <span>Miembro de la Sociedad Argentina de Radiología</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Honorarios -->
+    <section id="honorarios" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Honorarios y tiempos</h2>
+                <p class="section-subtitle">Tarifas transparentes y tiempos de entrega claros</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Informe estándar</h4>
+                            <div class="price">ARS 45.000</div>
+                            <div class="timing">Entrega en 48 horas</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check"></i> Informe médico completo</li>
+                            <li><i class="bi bi-check"></i> Resumen para paciente</li>
+                            <li><i class="bi bi-check"></i> PDF firmado digitalmente</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="pricing-card featured">
+                        <div class="pricing-header">
+                            <h4>Informe urgente</h4>
+                            <div class="price">ARS 65.000</div>
+                            <div class="timing">Entrega en menos de 12 horas</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check"></i> Todo lo del informe estándar</li>
+                            <li><i class="bi bi-check"></i> Prioridad máxima</li>
+                            <li><i class="bi bi-check"></i> Entrega rápida</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-lg-4">
+                    <div class="additional-service">
+                        <i class="bi bi-plus-circle text-primary"></i>
+                        <h5>Estudio adicional</h5>
+                        <p>30% descuento del mismo caso</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="additional-service">
+                        <i class="bi bi-camera-video text-primary"></i>
+                        <h5>Videollamada explicativa</h5>
+                        <p>ARS 20.000</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="payment-info">
+                        <i class="bi bi-credit-card text-accent"></i>
+                        <h5>Formas de pago</h5>
+                        <p>Mercado Pago o transferencia bancaria (pago previo)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Preguntas frecuentes</h2>
+                <p class="section-subtitle">Resolvé todas tus dudas</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    ¿Qué necesito para pedir una segunda opinión?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Tus estudios digitales (idealmente en formato DICOM o PDF) y una breve descripción del motivo de consulta.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    ¿Qué NO reemplaza este servicio?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    No reemplaza la consulta médica presencial ni la atención de urgencias.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    ¿Cómo se entrega el informe?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Por email seguro, en PDF firmado. El link de descarga expira a los 7 días.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                    ¿Qué pasa si no entiendo el informe?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Podés solicitar un resumen en lenguaje claro o una videollamada breve.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario -->
+    <section id="formulario" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Solicitar segunda opinión</h2>
+                <p class="section-subtitle">Completá el formulario para comenzar</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form class="consultation-form" id="consultationForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Nombre y apellido *</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email *</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">WhatsApp</label>
+                                <input type="tel" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">País/Ciudad</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Motivo de consulta *</label>
+                                <textarea class="form-control" rows="3" required></textarea>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Tipo de estudio *</label>
+                                <select class="form-select" required>
+                                    <option value="">Seleccionar...</option>
+                                    <option value="rm">Resonancia Magnética</option>
+                                    <option value="tc">Tomografía Computada</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">¿Es urgente?</label>
+                                <div class="form-check mt-2">
+                                    <input class="form-check-input" type="checkbox" id="urgente">
+                                    <label class="form-check-label" for="urgente">
+                                        Sí, necesito informe en menos de 12 horas
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Subir archivo (DICOM, ZIP, PDF)</label>
+                                <input type="file" class="form-control" accept=".dcm,.zip,.pdf">
+                                <div class="form-text">Archivos permitidos: DICOM, ZIP, PDF. Tamaño máximo: 100MB</div>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Pregunta opcional al médico</label>
+                                <textarea class="form-control" rows="2"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="consent-section">
+                                    <h5>Consentimiento informado</h5>
+                                    <div class="consent-text">
+                                        <p>
+                                            Declaro que solicito una segunda opinión en neuroimágenes a la Dra. Marina Steffen, 
+                                            médica especialista en Diagnóstico por Imágenes. Entiendo que este servicio se realiza 
+                                            a distancia y se limita al análisis de los estudios que yo envío, sin examen físico ni 
+                                            acceso completo a mi historia clínica. Acepto que este informe no reemplaza la consulta 
+                                            médica presencial ni la atención de urgencias. Autorizo el uso de mis datos y estudios 
+                                            con fines estrictamente asistenciales, garantizando la confidencialidad y el resguardo 
+                                            de mi privacidad.
+                                        </p>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="consent" required>
+                                        <label class="form-check-label" for="consent">
+                                            Acepto términos y condiciones y doy mi consentimiento informado *
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="bi bi-send me-2"></i>
+                                    Enviar solicitud
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aviso Legal -->
+    <section class="legal-notice bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="legal-content text-center">
+                        <h5>Aviso legal</h5>
+                        <p>
+                            Este servicio brinda <strong>segundas opiniones médicas a distancia</strong>. 
+                            No sustituye el diagnóstico definitivo de tu médico tratante ni la atención de urgencias. 
+                            Se garantiza confidencialidad, protección de datos personales y cumplimiento de la Ley 26.529.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">¿Tenés alguna duda? Contactame</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="contact-card text-center">
+                        <i class="bi bi-envelope-fill text-primary"></i>
+                        <h5>Email</h5>
+                        <p>consultas@drasteffen.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-card text-center">
+                        <i class="bi bi-whatsapp text-success"></i>
+                        <h5>WhatsApp</h5>
+                        <p>+54 9 11 1234-5678</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-card text-center">
+                        <i class="bi bi-clock-fill text-info"></i>
+                        <h5>Horarios</h5>
+                        <p>Lun a Vie: 9:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h5><i class="bi bi-activity me-2"></i>Dra. Marina Steffen</h5>
+                        <p>Especialista en Diagnóstico por Imágenes - Neurorradiología</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6>Enlaces rápidos</h6>
+                    <ul class="footer-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#honorarios">Honorarios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6>Legal</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="#">Aviso legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 Dra. Marina Steffen. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="/js/index.js"></script>
+</body>
+</html>
